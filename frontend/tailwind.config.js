@@ -52,7 +52,24 @@ module.exports = {
   				'3': 'hsl(var(--chart-3))',
   				'4': 'hsl(var(--chart-4))',
   				'5': 'hsl(var(--chart-5))'
+  			},
+  			juliana: {
+  				DEFAULT: '#FB7185',
+  				light: '#FDA4AF'
+  			},
+  			mariana: {
+  				DEFAULT: '#8B5CF6',
+  				light: '#A78BFA'
+  			},
+  			fred: {
+  				DEFAULT: '#10B981',
+  				light: '#34D399'
   			}
+  		},
+  		fontFamily: {
+  			sans: ['DM Sans', 'sans-serif'],
+  			heading: ['Outfit', 'sans-serif'],
+  			mono: ['JetBrains Mono', 'monospace']
   		},
   		keyframes: {
   			'accordion-down': {
