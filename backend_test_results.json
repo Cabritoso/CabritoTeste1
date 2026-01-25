@@ -1,0 +1,94 @@
+{
+  "summary": {
+    "total_tests": 14,
+    "passed_tests": 13,
+    "success_rate": 0.9285714285714286,
+    "timestamp": "2026-01-25T23:49:57.134968"
+  },
+  "detailed_results": [
+    {
+      "test": "Health Check",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-01-25T23:48:34.101049"
+    },
+    {
+      "test": "User Registration",
+      "success": true,
+      "details": "",
+      "timestamp": "2026-01-25T23:48:35.244707"
+    },
+    {
+      "test": "User Authentication",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-01-25T23:48:36.096182"
+    },
+    {
+      "test": "Chat with Juliana (Portuguese)",
+      "success": true,
+      "details": "",
+      "timestamp": "2026-01-25T23:48:44.210683"
+    },
+    {
+      "test": "Chat with Mariana (Fashion)",
+      "success": false,
+      "details": "Status: 408, Data: Request timeout",
+      "timestamp": "2026-01-25T23:49:16.311951"
+    },
+    {
+      "test": "Chat with Fred (Investment)",
+      "success": true,
+      "details": "",
+      "timestamp": "2026-01-25T23:49:46.778072"
+    },
+    {
+      "test": "Market Quote (AAPL)",
+      "success": true,
+      "details": "",
+      "timestamp": "2026-01-25T23:49:50.098376"
+    },
+    {
+      "test": "Market Search",
+      "success": true,
+      "details": "",
+      "timestamp": "2026-01-25T23:49:51.255784"
+    },
+    {
+      "test": "Fashion Trends",
+      "success": true,
+      "details": "",
+      "timestamp": "2026-01-25T23:49:52.121612"
+    },
+    {
+      "test": "Fashion Lookbook",
+      "success": true,
+      "details": "",
+      "timestamp": "2026-01-25T23:49:52.985172"
+    },
+    {
+      "test": "Chat History (Juliana)",
+      "success": true,
+      "details": "",
+      "timestamp": "2026-01-25T23:49:54.516296"
+    },
+    {
+      "test": "Get Preferences",
+      "success": true,
+      "details": "",
+      "timestamp": "2026-01-25T23:49:55.420878"
+    },
+    {
+      "test": "Update Preferences",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-01-25T23:49:56.284050"
+    },
+    {
+      "test": "Get Notifications",
+      "success": true,
+      "details": "",
+      "timestamp": "2026-01-25T23:49:57.134299"
+    }
+  ]
+}
